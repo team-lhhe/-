@@ -6,6 +6,8 @@ public class Sing {
 
         // 1절 출력부
          System.out.println("우리나라 만세");
+	System.out.println("마르고 닳도록");
+	System.out.println("동해물과 백두산이");
 
         // 후렴구 출력부
         System.out.println("무궁화 삼천리 화려강산" +
